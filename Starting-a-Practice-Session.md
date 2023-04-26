@@ -6,7 +6,7 @@ The first view shown below has you first choosing the musical piece to practice,
 
 After clicking continue, you will be shown the Start Recording view. If you want to start a live recording, click the "Start" button. Otherwise, if you would like to upload a pre-recorded session to be analyzed, you may click the "Upload a Recording" button. Only WAV (.wav) files are accepted currently.
 
-![Start or Upload a Recording]
+![Start or Upload a Recording](https://user-images.githubusercontent.com/21985685/234720791-30002374-8deb-4a59-9aaa-53fa59442822.png)
 
 If you chose to start a live recording, the below view will be shown. In the center of the screen is a metronome you may use during your recording. To start/stop it, click the metronome icon. You may also adjust the beats per bar value with the "-" and "+" buttons, and you may also toggle the sound of the metronome with the checkbox.
 
